@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Opendoor CRM</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Opendoor">
+<meta name="theme-color" content="#0EA5E9">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="assets/icon-192.png" alt="Opendoor" />
+      <div class="titles">
+        <strong>Opendoor CRM</strong>
+        <span>двери и ламинат</span>
+      </div>
+    </div>
+    <div class="actions">
+      <button id="quickAdd" class="chip">+ Сделка</button>
+    </div>
+  </header>
+
+  <nav class="navbar" id="nav">
+    <button class="active" data-screen="pipeline">Воронка</button>
+    <button data-screen="deal">Сделка</button>
+    <button data-screen="clients">Клиенты</button>
+    <button data-screen="docs">Документы</button>
+    <button data-screen="warehouse">Склады</button>
+    <button data-screen="tasks">Задачи</button>
+    <button data-screen="reports">Отчёты</button>
+    <button data-screen="settings">Настройки</button>
+  </nav>
+
+  <main id="app"></main>
+
+  <div class="fab" id="fab">＋</div>
+
+  <div id="sheet" class="sheet hidden" aria-hidden="true">
+    <div class="sheet-panel">
+      <div class="drag"></div>
+      <h3>Новая сделка</h3>
+      <label>Клиент</label>
+      <input id="newClient" class="input" placeholder="ФИО / Компания">
+      <div class="grid2">
+        <div>
+          <label>Телефон</label>
+          <input id="newPhone" class="input" placeholder="+7 ___ ___ __ __">
+        </div>
+        <div>
+          <label>Сумма (₸)</label>
+          <input id="newAmount" type="number" class="input" placeholder="0">
+        </div>
+      </div>
+      <label>Источник</label>
+      <select id="newSource" class="input">
+        <option>Instagram</option><option>2ГИС</option><option>Реклама</option><option>Рекомендация</option><option>Магазин</option><option>WhatsApp</option>
+      </select>
+      <button id="saveDeal" class="btn primary full">Создать</button>
+    </div>
+  </div>
+
+  <footer class="install-hint" id="installHint" hidden>
+    <span>Добавьте на Домой: Поделиться → На экран «Домой»</span>
+    <button class="btn ghost" id="dismissInstall">Ок</button>
+  </footer>
+
+<script src="app.js"></script>
+</body>
+</html>
